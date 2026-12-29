@@ -1,2 +1,2 @@
 arjin abi git öğrencem
-git
+nasısın arjin abi çok mu iyisin yoksa
