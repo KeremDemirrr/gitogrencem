@@ -14,3 +14,5 @@ print(boolean_var)
 print(type(boolean_var)) #print içinde kullanılan type() variable türünü verir
 
 isinstance(int_var, bool)
+
+#deneme
